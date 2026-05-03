@@ -27,7 +27,6 @@ void System::update(float time) {
 
 void System::export_particles(const std::string& filename, size_t step) const {
     std::ofstream file(filename, std::ios::app);
-
     if (!file.is_open()) {
         std::cerr << "Error: Cannot open file " << filename << std::endl;
         return;

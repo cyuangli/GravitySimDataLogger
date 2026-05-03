@@ -108,9 +108,8 @@ $(BUILD_DIR):
 # Run
 # =========================
 
-run: all
-	./$(TARGET)
-
+run:
+	./$(TARGET) $(DURATION)
 
 # =========================
 # Clean
